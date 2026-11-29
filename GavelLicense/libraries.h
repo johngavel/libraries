@@ -91,13 +91,13 @@ static const LibraryInfo libraries[] = {
     NULL_LIBRARY_ENTRY("Adafruit MCP4725"),
 #endif
 #ifdef ADAFRUITNEOPIXELCOPYING_H
-    {"Adafruit NeoPixel", "1.15.5", "Adafruit_NeoPixel_COPYING", AdafruitNeoPixelCOPYING, AdafruitNeoPixelCOPYING_len,
+    {"Adafruit NeoPixel", "1.15.6", "Adafruit_NeoPixel_COPYING", AdafruitNeoPixelCOPYING, AdafruitNeoPixelCOPYING_len,
      AdafruitNeoPixelCOPYING_string},
 #else
     NULL_LIBRARY_ENTRY("Adafruit NeoPixel"),
 #endif
 #ifdef ADAFRUITSSDLICENSE_H
-    {"Adafruit SSD1306", "2.5.17", "Adafruit_SSD1306_license.txt", AdafruitSSDlicense, AdafruitSSDlicense_len,
+    {"Adafruit SSD1306", "2.5.18", "Adafruit_SSD1306_license.txt", AdafruitSSDlicense, AdafruitSSDlicense_len,
      AdafruitSSDlicense_string},
 #else
     NULL_LIBRARY_ENTRY("Adafruit SSD1306"),
