@@ -28,7 +28,9 @@ trap 'rm -f "$TMP_FILE" "$TMP_HEADER"' EXIT
 
 if [[ $ACTION == "--clean" ]]; then
   while IFS=',' read -r dir name version license full_license header_file; do
-    Delete "$OUTPUT_DIR"/"$header_file"
+    if [[ -n $header_file ]]; then
+      Delete "$OUTPUT_DIR"/"$header_file"
+    fi
   done < "$TMP_FILE"
   Delete "$OUTPUT_FILE"
   exit 0
@@ -36,7 +38,9 @@ fi
 
 if [[ $ACTION == "--build" ]]; then
   while IFS=',' read -r dir name version license full_license header_file; do
-    createfileheader.sh "$HOME_DIR"/libraries/"$dir"/"$license" "$OUTPUT_DIR"/"$header_file" "$full_license" "$full_license"
+    if [[ -n $dir && -n $license && -n $header_file ]]; then
+      createfileheader.sh "$HOME_DIR"/libraries/"$dir"/"$license" "$OUTPUT_DIR"/"$header_file" "$full_license" "$full_license"
+    fi
   done < "$TMP_FILE"
 
   # Generate header into TMP_HEADER
