@@ -1,5 +1,5 @@
-#ifndef __GAVEL_UTIL
-#define __GAVEL_UTIL
+#ifndef __GAVEL_UTIL_H
+#define __GAVEL_UTIL_H
 
 #include "average.h"
 #include "communication.h"
@@ -8,4 +8,4 @@
 #include "stopwatch.h"
 #include "timer.h"
 
-#endif
+#endif // __GAVEL_UTIL_H

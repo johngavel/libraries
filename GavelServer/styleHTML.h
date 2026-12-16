@@ -1,5 +1,5 @@
-#ifndef __STYLEHTML_H
-#define __STYLEHTML_H
+#ifndef __GAVEL_STYLEHTML_H
+#define __GAVEL_STYLEHTML_H
 
 /* Auto-generated from style.html - do not edit manually */
 
@@ -140,4 +140,4 @@ static const char* styleHTML[] = {
 
 #define STYLEHTML_COUNT (sizeof(styleHTML) / sizeof((styleHTML)[0]))
 
-#endif /* __STYLEHTML_H */
+#endif /* __GAVEL_STYLEHTML_H */

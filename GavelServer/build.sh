@@ -6,14 +6,50 @@ if ! source common.sh 2> /dev/null; then
   exit 1
 fi
 
-BUILD=$1
-CURRENT_DIR=$2
+# Source helper scripts
+if ! source testcommon.sh 2> /dev/null; then
+  log_error "testcommon.sh not found. Please ensure it's in the same directory." >&2
+  exit 1
+fi
+
+DO_SHOW=false
+BUILD="$1"
+CURRENT_DIR="$2"
+shift
+shift
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    -v | --verbose) DO_SHOW=true ;;
+    --)
+      shift
+      break
+      ;;
+    *)
+      log_error "Unknown option: $1"
+      exit 1
+      ;;
+  esac
+  shift
+done
 
 case "$BUILD" in
-  --clean) Delete "$CURRENT_DIR/styleHTML.h" ;;
+  --clean)
+    clean_tests $CURRENT_DIR
+    Delete "$CURRENT_DIR/styleHTML.h"
+    ;;
   --pre) ;;
   --post) ;;
-  --build) bash htmlheader.sh $CURRENT_DIR/assets/style.html $CURRENT_DIR/styleHTML.h styleHTML ;;
+  --build)
+    bash htmlheader.sh $CURRENT_DIR/assets/style.html $CURRENT_DIR/styleHTML.h styleHTML
+    ;;
+  --test)
+    run_tests $CURRENT_DIR $DO_SHOW
+    exit $?
+    ;;
+  --debug)
+    #debug_test <current directory> <test name>
+    ;;
   *)
     log_failed "Invalid Command Argument: $BUILD"
     exit 1

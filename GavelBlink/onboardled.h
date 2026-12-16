@@ -1,5 +1,5 @@
-#ifndef __GAVEL_BLINK
-#define __GAVEL_BLINK
+#ifndef __GAVEL_BLINK_H
+#define __GAVEL_BLINK_H
 
 #include "architecture.h"
 
@@ -19,4 +19,4 @@ private:
   bool state;
 };
 
-#endif
+#endif // __GAVEL_BLINK_H

@@ -1,9 +1,9 @@
-#ifndef __GAVEL_STARTUP
-#define __GAVEL_STARTUP
+#ifndef __GAVEL_STARTUP_H
+#define __GAVEL_STARTUP_H
 
 void setup0Start();
 void setup1Start();
 void setup0Complete();
 void setup1Complete();
 
-#endif
+#endif // __GAVEL_STARTUP_H

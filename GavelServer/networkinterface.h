@@ -1,5 +1,5 @@
-#ifndef __GAVEL_HTTP_SERVER
-#define __GAVEL_HTTP_SERVER
+#ifndef __GAVEL_HTTP_SERVER_H
+#define __GAVEL_HTTP_SERVER_H
 
 #include "Client.h"
 #include "architecture.h"
@@ -41,4 +41,4 @@ unsigned int clientWrite(Client* client, HTMLBuilder* html);
 bool clientConnected(Client* client);
 void clientClose(Client* client);
 
-#endif
+#endif // __GAVEL_HTTP_SERVER_H

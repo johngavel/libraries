@@ -1,5 +1,5 @@
-#ifndef __GAVEL_ANALOG_DATA
-#define __GAVEL_ANALOG_DATA
+#ifndef __GAVEL_ANALOG_DATA_H
+#define __GAVEL_ANALOG_DATA_H
 
 #define MAX_ANALOG 4095
 
@@ -18,4 +18,4 @@ typedef struct {
   SIGNAL signal[MAX_CHANNEL];
 } ProcessedSample;
 
-#endif
+#endif // __GAVEL_ANALOG_DATA_H

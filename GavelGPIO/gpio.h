@@ -1,5 +1,5 @@
-#ifndef __GAVEL_GPIO
-#define __GAVEL_GPIO
+#ifndef __GAVEL_GPIO_H
+#define __GAVEL_GPIO_H
 
 #include "architecture.h"
 #include "expander.h"
@@ -60,4 +60,4 @@ private:
   static void statusCmd(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_GPIO_H

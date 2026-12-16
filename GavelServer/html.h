@@ -1,5 +1,5 @@
-#ifndef __GAVEL_HTML
-#define __GAVEL_HTML
+#ifndef __GAVEL_HTML_H
+#define __GAVEL_HTML_H
 #include <Arduino.h>
 
 class HTMLBuilder {
@@ -36,4 +36,4 @@ private:
   unsigned long index;
 };
 
-#endif
+#endif // __GAVEL_HTML_H

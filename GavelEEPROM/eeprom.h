@@ -1,5 +1,5 @@
-#ifndef __GAVEL_EEPROM
-#define __GAVEL_EEPROM
+#ifndef __GAVEL_EEPROM_H
+#define __GAVEL_EEPROM_H
 
 #include "architecture.h"
 
@@ -69,4 +69,4 @@ private:
   static void mem(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_EEPROM_H

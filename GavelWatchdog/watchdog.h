@@ -1,5 +1,5 @@
-#ifndef __GAVEL_WATCHDOG
-#define __GAVEL_WATCHDOG
+#ifndef __GAVEL_WATCHDOG_H
+#define __GAVEL_WATCHDOG_H
 
 #include "architecture.h"
 
@@ -40,4 +40,4 @@ private:
   void* rebootCallback;
 };
 
-#endif
+#endif // __GAVEL_WATCHDOG_H

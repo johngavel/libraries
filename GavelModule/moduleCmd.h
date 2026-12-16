@@ -1,6 +1,6 @@
-#ifndef __GAVEL_MODULE_CMD
-#define __GAVEL_MODULE_CMD
+#ifndef __GAVEL_MODULE_CMD_H
+#define __GAVEL_MODULE_CMD_H
 
 void addModuleCommand();
 
-#endif
+#endif // __GAVEL_MODULE_CMD_H

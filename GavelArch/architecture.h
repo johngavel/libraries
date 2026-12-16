@@ -1,5 +1,5 @@
-#ifndef __GAVEL_ARCHITECTURE
-#define __GAVEL_ARCHITECTURE
+#ifndef __GAVEL_ARCHITECTURE_H
+#define __GAVEL_ARCHITECTURE_H
 
 #include "taskmanager.h"
 
@@ -64,4 +64,4 @@ private:
   static Mutex* mutex;
 };
 
-#endif
+#endif // __GAVEL_ARCHITECTURE_H

@@ -1,5 +1,5 @@
-#ifndef __GAVEL_SERVER
-#define __GAVEL_SERVER
+#ifndef __GAVEL_SERVER_H
+#define __GAVEL_SERVER_H
 
 #include "architecture.h"
 #include "files.h"
@@ -107,4 +107,4 @@ private:
   static void pageListCmd(OutputInterface* terminal) { SERVER->pageList(terminal); };
 };
 
-#endif
+#endif // __GAVEL_SERVER_H

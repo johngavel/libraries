@@ -1,5 +1,5 @@
-#ifndef __GAVEL_ANALYSIS
-#define __GAVEL_ANALYSIS
+#ifndef __GAVEL_ANALYSIS_H
+#define __GAVEL_ANALYSIS_H
 
 #include "analogdata.h"
 
@@ -35,4 +35,4 @@ private:
   SemLock semLock;
 };
 
-#endif
+#endif // __GAVEL_ANALYSIS_H

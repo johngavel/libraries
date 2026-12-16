@@ -1,5 +1,5 @@
-#ifndef __GAVEL_DATA_STRUCTURE
-#define __GAVEL_DATA_STRUCTURE
+#ifndef __GAVEL_DATA_STRUCTURE_H
+#define __GAVEL_DATA_STRUCTURE_H
 
 class List {
 public:
@@ -63,4 +63,4 @@ private:
   bool stackError;
 };
 
-#endif
+#endif // __GAVEL_DATA_STRUCTURE_H

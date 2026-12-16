@@ -1,5 +1,5 @@
-#ifndef __GAVEL_SERIAL
-#define __GAVEL_SERIAL
+#ifndef __GAVEL_SERIAL_H
+#define __GAVEL_SERIAL_H
 
 #include "architecture.h"
 #include "lock.h"
@@ -29,4 +29,4 @@ private:
   void serialSetup();
 };
 
-#endif
+#endif // __GAVEL_SERIAL_H

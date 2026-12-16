@@ -1,5 +1,5 @@
-#ifndef __GAVEL_DEBUG_SCREEN
-#define __GAVEL_DEBUG_SCREEN
+#ifndef __GAVEL_DEBUG_SCREEN_H
+#define __GAVEL_DEBUG_SCREEN_H
 
 #include "datastructure.h"
 #include "screen.h"
@@ -38,4 +38,4 @@ private:
   ClassicQueue queue = ClassicQueue(8, 21);
 };
 
-#endif
+#endif // __GAVEL_DEBUG_SCREEN_H

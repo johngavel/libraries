@@ -1,9 +1,9 @@
-#ifndef __GAVEL_ARCH
-#define __GAVEL_ARCH
+#ifndef __GAVEL_ARCH_H
+#define __GAVEL_ARCH_H
 
 #include "gpio.h"
 #include "serialport.h"
 #include "startup.h"
 #include "taskmanager.h"
 
-#endif
+#endif // __GAVEL_ARCH_H

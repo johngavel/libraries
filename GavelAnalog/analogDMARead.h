@@ -1,5 +1,5 @@
-#ifndef __GAVEL_ANALOG_DMA_READ
-#define __GAVEL_ANALOG_DMA_READ
+#ifndef __GAVEL_ANALOG_DMA_READ_H
+#define __GAVEL_ANALOG_DMA_READ_H
 
 #include <architecture.h>
 #include <stopwatch.h>
@@ -48,4 +48,4 @@ private:
   TransferCapture* transfer = nullptr;
 };
 
-#endif
+#endif // __GAVEL_ANALOG_DMA_READ_H

@@ -1,5 +1,5 @@
-#ifndef __SSE_CONSOLE_H
-#define __SSE_CONSOLE_H
+#ifndef __GAVEL_SSE_CONSOLE_H
+#define __GAVEL_SSE_CONSOLE_H
 
 #include "datastructure.h"
 #include "sseclient.h"
@@ -50,4 +50,4 @@ public:
   int refresh;
 };
 
-#endif
+#endif // __GAVEL_SSE_CONSOLE_H

@@ -1,5 +1,5 @@
-#ifndef __GAVEL_TASK
-#define __GAVEL_TASK
+#ifndef __GAVEL_TASK_MANAGER_H
+#define __GAVEL_TASK_MANAGER_H
 
 #include <Arduino.h>
 #include <Terminal.h>
@@ -44,4 +44,4 @@ private:
   static void systemCmd(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_TASK_MANAGER_H

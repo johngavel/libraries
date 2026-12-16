@@ -45,9 +45,9 @@ if [[ $ACTION == "--build" ]]; then
 
   # Generate header into TMP_HEADER
   {
+    echo "#ifndef __GAVEL_LIBRARIES_H"
+    echo "#define __GAVEL_LIBRARIES_H"
     echo "/* Auto-generated library definitions */"
-    echo "#ifndef LIBRARIES_H"
-    echo "#define LIBRARIES_H"
     echo
     echo '#if __has_include("library_used.h")'
     echo '  #include "library_used.h"'
@@ -111,7 +111,7 @@ if [[ $ACTION == "--build" ]]; then
     PLATFORM_VERSION=$(arduino-cli board details -b rp2040:rp2040:rpipico | grep "Board version" | grep -oE '[0-9]+\.[0-9]+\.[0-9]+')
     echo "#define RASPBERRY_PICO_LICENSE LICENSE_ADD(\"Arduino-Pico\", \"${PLATFORM_VERSION}\", \"Pico_LICENSE\", -1)"
     echo
-    echo "#endif /* LIBRARIES_H */"
+    echo "#endif /* __GAVEL_LIBRARIES_H */"
   } > "$TMP_HEADER"
 
   # Only replace if different

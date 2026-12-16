@@ -1,5 +1,5 @@
-#ifndef __GAVEL_TELNET
-#define __GAVEL_TELNET
+#ifndef __GAVEL_TELNET_H
+#define __GAVEL_TELNET_H
 
 #include "architecture.h"
 #include "networkinterface.h"
@@ -28,4 +28,4 @@ private:
   static void closeTelnet(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_TELNET_H

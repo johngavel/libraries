@@ -1,5 +1,5 @@
-#ifndef __GAVEL_COMMON_HTML
-#define __GAVEL_COMMON_HTML
+#ifndef __GAVEL_COMMON_HTML_H
+#define __GAVEL_COMMON_HTML_H
 
 #include "html.h"
 #include "servermodule.h"
@@ -90,4 +90,4 @@ public:
   HTMLBuilder* getHtml(HTMLBuilder* html);
 };
 
-#endif
+#endif // __GAVEL_COMMON_HTML_H

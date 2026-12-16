@@ -1,5 +1,5 @@
-#ifndef __GAVEL_FILES
-#define __GAVEL_FILES
+#ifndef __GAVEL_FILES_H
+#define __GAVEL_FILES_H
 
 #include <Arduino.h>
 #include <LittleFS.h>
@@ -38,4 +38,4 @@ private:
   static void copyconCommand(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_FILES_H

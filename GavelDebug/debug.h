@@ -1,5 +1,5 @@
-#ifndef __GAVEL_DEBUG_
-#define __GAVEL_DEBUG_
+#ifndef __GAVEL_DEBUG_H
+#define __GAVEL_DEBUG_H
 
 #include "debugscreen.h"
 
@@ -7,4 +7,4 @@
 
 void DEBUG(String s);
 
-#endif
+#endif // __GAVEL_DEBUG_H

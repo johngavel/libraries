@@ -1,6 +1,6 @@
-#ifndef __GAVEL_BATCH
-#define __GAVEL_BATCH
+#ifndef __GAVEL_BATCH_H
+#define __GAVEL_BATCH_H
 
 void addBatchTerminalCommands();
 
-#endif
+#endif // __GAVEL_BATCH_H

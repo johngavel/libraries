@@ -1,5 +1,5 @@
-#ifndef __GAVEL_SCANNER
-#define __GAVEL_SCANNER
+#ifndef __GAVEL_SCANNER_H
+#define __GAVEL_SCANNER_H
 
 #include <Terminal.h>
 
@@ -18,4 +18,4 @@ private:
   static void scani2c(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_SCANNER_H

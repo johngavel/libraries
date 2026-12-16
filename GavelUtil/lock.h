@@ -1,5 +1,5 @@
-#ifndef __GAVEL_LOCK
-#define __GAVEL_LOCK
+#ifndef __GAVEL_LOCK_H
+#define __GAVEL_LOCK_H
 
 #include <Arduino.h>
 
@@ -32,4 +32,4 @@ private:
   semaphore_t semLock;
 };
 
-#endif
+#endif // __GAVEL_LOCK_H

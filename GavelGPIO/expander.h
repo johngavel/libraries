@@ -1,5 +1,5 @@
-#ifndef __GAVEL_EXPANDER
-#define __GAVEL_EXPANDER
+#ifndef __GAVEL_EXPANDER_H
+#define __GAVEL_EXPANDER_H
 
 #if __has_include("library_used.h")
 #include "library_used.h"
@@ -19,4 +19,4 @@ public:
   TCA9555* TCA1;
 };
 #endif
-#endif
+#endif // __GAVEL_EXPANDER_H

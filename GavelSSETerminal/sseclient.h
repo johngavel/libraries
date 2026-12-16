@@ -1,5 +1,5 @@
-#ifndef __GAVEL_SSE_CLIENT
-#define __GAVEL_SSE_CLIENT
+#ifndef __GAVEL_SSE_CLIENT_H
+#define __GAVEL_SSE_CLIENT_H
 
 #include "networkinterface.h"
 
@@ -30,4 +30,4 @@ private:
   virtual void executeCommand(String command) = 0;
 };
 
-#endif
+#endif // __GAVEL_SSE_CLIENT_H

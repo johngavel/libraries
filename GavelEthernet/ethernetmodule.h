@@ -1,5 +1,5 @@
-#ifndef __GAVEL_ETHERNET
-#define __GAVEL_ETHERNET
+#ifndef __GAVEL_ETHERNET_H
+#define __GAVEL_ETHERNET_H
 
 #include "architecture.h"
 #include "networkinterface.h"
@@ -76,4 +76,4 @@ private:
   int port;
 };
 
-#endif
+#endif // __GAVEL_ETHERNET_H

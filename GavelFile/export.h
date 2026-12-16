@@ -1,5 +1,5 @@
-#ifndef __GAVEL_EXPORT
-#define __GAVEL_EXPORT
+#ifndef __GAVEL_EXPORT_H
+#define __GAVEL_EXPORT_H
 
 #include "files.h"
 
@@ -41,4 +41,4 @@ private:
   File importFile;
 };
 
-#endif
+#endif // __GAVEL_EXPORT_H

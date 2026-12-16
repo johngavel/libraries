@@ -1,5 +1,5 @@
-#ifndef __GAVEL_WIFI
-#define __GAVEL_WIFI
+#ifndef __GAVEL_WIFI_H
+#define __GAVEL_WIFI_H
 
 #include "architecture.h"
 #include "networkinterface.h"
@@ -67,4 +67,4 @@ private:
   int port;
 };
 
-#endif
+#endif // __GAVEL_WIFI_H

@@ -1,5 +1,5 @@
-#ifndef __SCRIPTHTML_H
-#define __SCRIPTHTML_H
+#ifndef __GAVEL_SCRIPTHTML_H
+#define __GAVEL_SCRIPTHTML_H
 
 /* Auto-generated from consoleScript.html - do not edit manually */
 
@@ -240,4 +240,4 @@ static const char* scriptHTML[] = {
 
 #define SCRIPTHTML_COUNT (sizeof(scriptHTML) / sizeof((scriptHTML)[0]))
 
-#endif /* __SCRIPTHTML_H */
+#endif /* __GAVEL_SCRIPTHTML_H */

@@ -1,5 +1,5 @@
-#ifndef __GAVEL_STRING
-#define __GAVEL_STRING
+#ifndef __GAVEL_STRING_H
+#define __GAVEL_STRING_H
 #include "Arduino.h"
 
 String tab(int lengthPrinted, int totalLength);
@@ -16,4 +16,4 @@ String timeString(unsigned long seconds);
 
 const char* printBuffer(byte* buffer, unsigned long length);
 
-#endif
+#endif // __GAVEL_STRING_H

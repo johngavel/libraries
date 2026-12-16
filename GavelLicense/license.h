@@ -1,5 +1,5 @@
-#ifndef __GAVEL_LICENSE
-#define __GAVEL_LICENSE
+#ifndef __GAVEL_LICENSE_H
+#define __GAVEL_LICENSE_H
 
 #include "datastructure.h"
 #include "libraries.h"
@@ -44,4 +44,4 @@ private:
   ClassicQueue licenseList = ClassicQueue(MAX_LICENSES, sizeof(LicenseFile));
 };
 
-#endif
+#endif // __GAVEL_LICENSE_H

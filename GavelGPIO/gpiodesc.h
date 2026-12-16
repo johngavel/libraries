@@ -1,5 +1,5 @@
-#ifndef __GAVEL_GPIO_DESC
-#define __GAVEL_GPIO_DESC
+#ifndef __GAVEL_GPIO_DESC_H
+#define __GAVEL_GPIO_DESC_H
 
 #include "lock.h"
 #include "timer.h"
@@ -62,4 +62,4 @@ private:
   bool validExecute;
 };
 
-#endif
+#endif // __GAVEL_GPIO_DESC_H

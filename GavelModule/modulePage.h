@@ -1,6 +1,6 @@
-#ifndef __GAVEL_MODULE_PAGE
-#define __GAVEL_MODULE_PAGE
+#ifndef __GAVEL_MODULE_PAGE_H
+#define __GAVEL_MODULE_PAGE_H
 
 void addModulePage();
 
-#endif
+#endif // __GAVEL_MODULE_PAGE_H

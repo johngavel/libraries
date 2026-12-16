@@ -1,6 +1,6 @@
+#ifndef __GAVEL_LIBRARIES_H
+#define __GAVEL_LIBRARIES_H
 /* Auto-generated library definitions */
-#ifndef LIBRARIES_H
-#define LIBRARIES_H
 
 #if __has_include("library_used.h")
 #include "library_used.h"
@@ -79,7 +79,7 @@ static const LibraryInfo libraries[] = {
     NULL_LIBRARY_ENTRY("Adafruit BusIO"),
 #endif
 #ifdef ADAFRUITGFXLIBRARYLICENSE_H
-    {"Adafruit GFX Library", "2.0.0", "Adafruit_GFX_Library_license.txt", AdafruitGFXLibrarylicense,
+    {"Adafruit GFX Library", "2.0.1", "Adafruit_GFX_Library_license.txt", AdafruitGFXLibrarylicense,
      AdafruitGFXLibrarylicense_len, AdafruitGFXLibrarylicense_string},
 #else
     NULL_LIBRARY_ENTRY("Adafruit GFX Library"),
@@ -91,7 +91,7 @@ static const LibraryInfo libraries[] = {
     NULL_LIBRARY_ENTRY("Adafruit MCP4725"),
 #endif
 #ifdef ADAFRUITNEOPIXELCOPYING_H
-    {"Adafruit NeoPixel", "1.15.6", "Adafruit_NeoPixel_COPYING", AdafruitNeoPixelCOPYING, AdafruitNeoPixelCOPYING_len,
+    {"Adafruit NeoPixel", "1.16.0", "Adafruit_NeoPixel_COPYING", AdafruitNeoPixelCOPYING, AdafruitNeoPixelCOPYING_len,
      AdafruitNeoPixelCOPYING_string},
 #else
     NULL_LIBRARY_ENTRY("Adafruit NeoPixel"),
@@ -103,7 +103,7 @@ static const LibraryInfo libraries[] = {
     NULL_LIBRARY_ENTRY("Adafruit SSD1306"),
 #endif
 #ifdef ADAFRUITUNIFIEDSENSORLICENSE_H
-    {"Adafruit Unified Sensor", "1.1.15", "Adafruit_Unified_Sensor_LICENSE.txt", AdafruitUnifiedSensorLICENSE,
+    {"Adafruit Unified Sensor", "1.2.0", "Adafruit_Unified_Sensor_LICENSE.txt", AdafruitUnifiedSensorLICENSE,
      AdafruitUnifiedSensorLICENSE_len, AdafruitUnifiedSensorLICENSE_string},
 #else
     NULL_LIBRARY_ENTRY("Adafruit Unified Sensor"),
@@ -159,4 +159,4 @@ static const LibraryInfo libraries[] = {
 #define TERMINAL_LICENSE LICENSE_ADD(libraries[11], 11)
 #define RASPBERRY_PICO_LICENSE LICENSE_ADD("Arduino-Pico", "6.5.0", "Pico_LICENSE", -1)
 
-#endif /* LIBRARIES_H */
+#endif /* __GAVEL_LIBRARIES_H */

@@ -1,5 +1,5 @@
-#ifndef __GAVEL_TEMPERATURE
-#define __GAVEL_TEMPERATURE
+#ifndef __GAVEL_TEMPERATURE_H
+#define __GAVEL_TEMPERATURE_H
 
 #include "architecture.h"
 
@@ -35,4 +35,4 @@ private:
   static void temperatureStatus(OutputInterface* terminal);
 };
 
-#endif
+#endif // __GAVEL_TEMPERATURE_H
