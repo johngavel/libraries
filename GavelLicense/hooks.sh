@@ -36,13 +36,12 @@ done
 case "$BUILD" in
   --clean)
     clean_tests $CURRENT_DIR
-    Delete "$CURRENT_DIR/styleHTML.h"
+    $CURRENT_DIR/assets/generate_libraries_header.sh --clean "$CURRENT_DIR/.." "$CURRENT_DIR"
     ;;
-  --pre) ;;
+  --pre | --build)
+    $CURRENT_DIR/assets/generate_libraries_header.sh --build "$CURRENT_DIR/.." "$CURRENT_DIR"
+    ;;
   --post) ;;
-  --build)
-    bash htmlheader.sh $CURRENT_DIR/assets/style.html $CURRENT_DIR/styleHTML.h styleHTML
-    ;;
   --test)
     run_tests $CURRENT_DIR $DO_SHOW
     exit $?

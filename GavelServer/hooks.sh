@@ -36,13 +36,12 @@ done
 case "$BUILD" in
   --clean)
     clean_tests $CURRENT_DIR
-    Delete "$CURRENT_DIR/consoleScript.h"
+    Delete "$CURRENT_DIR/styleHTML.h"
     ;;
-  --pre) ;;
+  --pre | --build)
+    bash htmlheader.sh $CURRENT_DIR/assets/style.html $CURRENT_DIR/styleHTML.h styleHTML
+    ;;
   --post) ;;
-  --build)
-    htmlheader.sh $CURRENT_DIR/assets/consoleScript.html $CURRENT_DIR/consoleScript.h scriptHTML
-    ;;
   --test)
     run_tests $CURRENT_DIR $DO_SHOW
     exit $?
